@@ -165,19 +165,6 @@
   to   { transform: scaleY(0) skewY(-6deg); opacity: 1; }
 }
 
-.particle {
-  position: absolute;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: white;
-  animation: burst 0.8s ease-out forwards;
-}
-
-@keyframes burst {
-  from { transform: translateX(0); opacity: 1; }
-  to   { transform: translateX(250px); opacity: 0; }
-}
 .chime {
   position: absolute;
   width: 100px;
@@ -204,10 +191,175 @@
   from { transform: scaleY(1) skewY(6deg); opacity: 1; }
   to   { transform: scaleY(0) skewY(6deg); opacity: 1; }
 }
+.bar3 {
+  position: absolute;
+  top: 0;
+  width: 50vw;
+  height: 100vh;
+  background: rgb(255, 128, 0);
+  transform-origin: bottom;
+  animation: vswipe 0.3s ease-out forwards;
+}
+.soft {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgb(171, 87, 255);
+  animation: soft 1.5s ease-out forwards;
+}
+
+@keyframes soft {
+  from { transform: scale(0.8); opacity: 0.6; }
+  to   { transform: scale(1.3); opacity: 0; }
+}
+
+.square2 {
+  position: absolute;
+  width: 30vw;
+  height: 30vw;
+  background: rgb(255, 220, 19);
+  animation: spin 0.5s ease-out forwards;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); opacity: 1; }
+  to   { transform: rotate(180deg); opacity: 0; }
+}
+
+.scratch {
+  position: absolute;
+  width: 30vh;
+  height: 30vh;
+  background: rgb(255, 54, 54);
+  animation: scratch 0.3s linear forwards;
+}
+
+.bar4 {
+  position: absolute;
+  left: 0;
+  width: 100vw;
+  height: 50vw;
+  background: rgb(14, 252, 33);
+  transform-origin: right;
+  animation: swipe 0.3s ease-out forwards;
+}
+
+@keyframes swipe {
+  from { transform: scaleX(1); opacity: 0; }
+  to   { transform: scaleX(0); opacity: 1; }
+}
+
+@keyframes scratch {
+  0%   { transform: translateX(-80px) rotate(-10deg); opacity: 1; }
+  25%  { transform: translateX(80px) rotate(10deg); }
+  50%  { transform: translateX(-60px) rotate(-8deg); }
+  75%  { transform: translateX(60px) rotate(8deg); }
+  100% { transform: translateX(0) rotate(0deg); opacity: 0; }
+}
+.circle2 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgb(92, 70, 255);
+  animation: pop 0.6s ease-out forwards;
+}
+.flash2 {
+  position: fixed;
+  inset: 0;
+  background: rgb(51, 177, 255);
+  animation: flash 0.3s ease-out forwards;
+}
+.halfmoon2 {
+  position: absolute;
+  width: 40vw;
+  height: 20vw;
+  border-radius: 100vw 100vw 0 0;
+  background: rgb(80, 255, 211);
+  animation: flip 0.5s ease-out forwards;
+}
+
+@keyframes flip {
+  from { transform: rotate(0deg) scale(0.5); opacity: 1; }
+  to   { transform: rotate(-180deg) scale(1.5); opacity: 0; }
+}
+.square3 {
+  position: absolute;
+  width: 30vw;
+  height: 30vw;
+  background: rgb(68, 255, 54);
+  animation: spin 0.9s ease-out forwards;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); opacity: 1; }
+  to   { transform: rotate(180deg); opacity: 0; }
+}
+
+.dot2 {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgb(46, 255, 255);
+  animation: dot 0.3s ease-out forwards;
+}
+
+@keyframes dot {
+  from { transform: scale(1.2); opacity: 1; }
+  to   { transform: scale(0); opacity: 0; }
+}
+
+.swipe {
+  position: absolute;
+  top: 0;
+  width: 100vh;
+  height: 400vh;
+  background: rgb(36, 255, 197);
+  transform-origin: top;
+  animation: vswipe 0.3s ease-out forwards;
+}
+@keyframes vswipe {
+  from { transform: scaleY(0); opacity: 1; }
+  to   { transform: scaleY(1); opacity: 0; }
+}
+
+.scratch2 {
+  position: absolute;
+  width: 30vh;
+  height: 30vh;
+  background: rgb(255, 187, 14);
+  animation: scratch 0.3s linear forwards;
+}
+
+.morph2 {
+  position: absolute;
+  width: 40vw;
+  height: 40vw;
+  background: rgb(255, 73, 23);
+  animation: morph2 0.6s ease-in-out forwards;
+}
+
+@keyframes morph2 {
+  from { border-radius: 0%; transform: rotate(0deg); opacity: 1; }
+  to   { border-radius: 65%; transform: rotate(-90deg); opacity: 0; }
+}
     </style>
 </head>
 <body>
-    <div class="particle"></div>
+</body>
+<div class="morph2"></div>
+  <div class="scratch2"></div>
+  <div class="swipe"></div>
+  <div class="dot2"></div>
+  <div class="square3"></div>
+  <div class="halfmoon2"></div>
+  <div class="flash2"></div>
+<div class="circle2"></div>
+  <div class="bar4"></div>
+  <div class="scratch"></div>
+   <div class="square2"></div>
     <div class="snare"></div>
     <div class="ring"></div>
     <div class="thump"></div>
@@ -215,12 +367,14 @@
     <div class="halfmoon"></div>
     <div class="morph"></div>
     <div class="square"></div>
+    <div class="bar3"></div>
     <div class="bar2"></div>
     <div class="bar"></div>
     <div class="circle"></div>
     <div class="flash"></div>
     <div class="chime"></div>
     <div class="snap"></div>
+    <div class="soft"></div>
     <div id="letter">livtap</div>
 
     <script>
@@ -238,19 +392,19 @@
         const soundK = new Audio ("sounds/snare.mp3");
         const soundL = new Audio ("sounds/chime3.mp3");
         const soundM = new Audio ("sounds/snap.mp3");
-        const soundN = new Audio ("sounds/n.wav");
-        const soundO = new Audio ("sounds/o.wav");
-        const soundP = new Audio ("sounds/p.wav");
-        const soundQ = new Audio ("sounds/q.wav");
-        const soundR = new Audio ("sounds/r.wav");
-        const soundS = new Audio ("sounds/s.wav");
-        const soundT = new Audio ("sounds/t.wav");
-        const soundU = new Audio ("sounds/u.wav");
-        const soundV = new Audio ("sounds/v.wav");
-        const soundW = new Audio ("sounds/w.wav");
-        const soundX = new Audio ("sounds/x.wav");
-        const soundY = new Audio ("sounds/y.wav");
-        const soundZ = new Audio ("sounds/z.wav");
+        const soundN = new Audio ("sounds/chime4.mp3");
+        const soundO = new Audio ("sounds/soft.mp3");
+        const soundP = new Audio ("sounds/slidingsynth2.mp3");
+        const soundQ = new Audio ("sounds/scratch.mp3");
+        const soundR = new Audio ("sounds/swipe.mp3");
+        const soundS = new Audio ("sounds/slidingsynth3.mp3");
+        const soundT = new Audio ("sounds/flash.mp3");
+        const soundU = new Audio ("sounds/aww.mp3");
+        const soundV = new Audio ("sounds/babysong.mp3");
+        const soundW = new Audio ("sounds/chime5.mp3");
+        const soundX = new Audio ("sounds/ooo.mp3");
+        const soundY = new Audio ("sounds/wow.mp3");
+        const soundZ = new Audio ("sounds/kiki.mp3");
 
         document.addEventListener("keydown", function(event){
      if (event.key === "a") {
@@ -358,69 +512,109 @@
             document.body.appendChild(snap);
         }
         if (event.key === "n") {
-            letter.textContent = "n";
             soundN.currentTime = 0;
             soundN.play();
+
+            const bar3 = document.createElement("div");
+            bar3.classList.add("bar3");
+            document.body.appendChild(bar3);
         }
         if (event.key === "o") {
-            letter.textContent = "o";
             soundO.currentTime = 0;
             soundO.play();
+
+            const soft = document.createElement("div");
+            soft.classList.add("soft");
+            document.body.appendChild(soft);
         }
         if (event.key === "p") {
-            letter.textContent = "p";
             soundP.currentTime = 0;
             soundP.play();
+
+            const square2 = document.createElement("div");
+            square2.classList.add("square2");
+            document.body.appendChild(square2);
         }
         if (event.key === "q") {
-            letter.textContent = "q";
             soundQ.currentTime = 0;
             soundQ.play();
+
+            const scratch = document.createElement("div");
+            scratch.classList.add("scratch");
+            document.body.appendChild(scratch);
         }
         if (event.key === "r") {
-            letter.textContent = "r";
             soundR.currentTime = 0;
             soundR.play();
+
+            const bar4 = document.createElement("div");
+            bar4.classList.add("bar4");
+            document.body.appendChild(bar4);
         }
         if (event.key === "s") {
-            letter.textContent = "s";
             soundS.currentTime = 0;
             soundS.play();
+
+            const circle2 = document.createElement("div");
+            circle2.classList.add("circle2");
+            document.body.appendChild(circle2);
         }
         if (event.key === "t") {
-            letter.textContent = "t";
             soundT.currentTime = 0;
             soundT.play();
+
+            const flash2 = document.createElement("div");
+            flash2.classList.add("flash2");
+            document.body.appendChild(flash2);
         }
         if (event.key === "u") {
-            letter.textContent = "u";
+
             soundU.currentTime = 0;
             soundU.play();
+
+            const halfmoon2 = document.createElement("div");
+            halfmoon2.classList.add("halfmoon2");
+            document.body.appendChild(halfmoon2);
         }
         if (event.key === "v") {
-            letter.textContent = "v";
             soundV.currentTime = 0;
             soundV.play();
+
+            const square3 = document.createElement("div");
+            square3.classList.add("square3");
+            document.body.appendChild(square3);
         }
         if (event.key === "w") {    
-            letter.textContent = "w";
             soundW.currentTime = 0;
-            soundW.play();    
+            soundW.play();   
+            
+            const dot2 = document.createElement("div");
+            dot2.classList.add("dot2");
+            document.body.appendChild(dot2);
         } 
         if (event.key === "x") {
-            letter.textContent = "x";
             soundX.currentTime = 0;
             soundX.play();
+
+            const swipe = document.createElement("div");
+            swipe.classList.add("swipe");
+            document.body.appendChild(swipe);
         }
         if (event.key === "y") {
-            letter.textContent = "y";
             soundY.currentTime = 0;
             soundY.play();
+
+            const scratch2 = document.createElement("div");
+            scratch2.classList.add("scratch2");
+            document.body.appendChild(scratch2);
         }
         if (event.key === "z") {
-            letter.textContent = "z";
             soundZ.currentTime = 0;
             soundZ.play();
+
+            const morph2 = document.createElement("div");
+            morph2.classList.add("morph2");
+            document.body.appendChild(morph2);
         }
         });
 
